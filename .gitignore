@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+env/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model artifacts
+*.safetensors
+*.pt
+*.bin
+*.h5
+*.onnx
+
+# Local environment configs
+.vscode/
+*.log
+
+# System/OS Files
+.DS_Store
+Thumbs.db
